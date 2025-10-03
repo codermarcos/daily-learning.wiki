@@ -6,4 +6,4 @@ This repository contains study tracks that I’m following, as well as notes on 
 
 ## Paths:
 
-- AI image generation
+- [AI image generation](/codermarcos/daily-learning/wiki/)
