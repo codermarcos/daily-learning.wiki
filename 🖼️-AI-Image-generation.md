@@ -29,11 +29,15 @@
     - High -> can improve realism, but diminishing returns (and slower). Too high sometimes makes images look "overcooked."
   - The number can vary between (1 and N)
 
-
 - **Sampler** = The algorithm that controls how noise is removed step by step.
   - Euler a -> fast, creative, less deterministic.
   - DPM++ 2M Karras -> smooth, detailed, highly recommended.
   - DDIM -> older, predictable, fast for testing.
+
+- **Seed** = The random number that initializes noise. 
+  - Same seed + prompt + config = exact same image. 
+  - Changing seed = different variation.
+  - Good for reproducing or exploring variations systematically.
 
 - **CFG** = Classifier-Free Guidance.
   - Used to control how strongly the model follows your text prompt versus just producing random plausible images.
@@ -45,6 +49,14 @@
       - Can cause overbaked, distorted, or ugly results (like too many extra fingers, harsh edges).
   - The number can vary between (1 and N)
 
+- **Negative Prompt** = As the name say defines what you don’t want.
+  - Super important for Stable Diffusion!
+  - Example prompts: low quality, blurry, bad anatomy, extra fingers, text, watermark
+    - It is common to find it in chinese characters here
+      - Training Artifacts
+      - Prompt Embeddings
+      - Copy-Paste Culture from CivitAI
+      - "Noise" Tokens for Prompt Weighting
 
 # How generative models work
 
