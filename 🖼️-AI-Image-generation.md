@@ -50,8 +50,6 @@
 
 - **Overview**
   - https://www.youtube.com/watch?v=F1X4fHzF4mQ
-
-- **Diffusion model**
   - https://www.youtube.com/watch?v=iv-5mZ_9CPY
 
 # Next step
