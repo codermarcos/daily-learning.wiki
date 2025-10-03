@@ -20,8 +20,31 @@
 - [Flux dev](https://huggingface.co/collections/black-forest-labs/flux1-679d013aee236841c0e9d38a)
   - T2I = Text to Image
 
-# Configurations
+# Configurations that can really improve the generation
 
+- **Steps** = Number of denoising iterations.
+  - The number could variate depending the model this is how it works
+    - Low -> fast, but less detail.
+    - Medium -> sweet spot.
+    - High -> can improve realism, but diminishing returns (and slower).
+  - The number can vary between (1 and N)
+
+Too high sometimes makes images look “overcooked.”
+
+- **Sampler** = The algorithm that controls how noise is removed step by step
+  - Euler a -> fast, creative, less deterministic.
+  - DPM++ 2M Karras -> smooth, detailed, highly recommended.
+  - DDIM -> older, predictable, fast for testing.
+
+- **CFG** = Classifier-Free Guidance
+  - Used to control how strongly the model follows your text prompt versus just producing random plausible images.
+  - The number could variate depending the model this is how it works
+    - Low CFG -> The model has a lot of freedom.
+      - Output may look more "natural" but not match your text closely.
+    - Medium CFG -> Balanced. This is the sweet spot for most models.
+    - High CFG -> Model is forced to follow the prompt exactly.
+      - Can cause overbaked, distorted, or ugly results (like too many extra fingers, harsh edges).
+  - The number can vary between (1 and N)
 
 
 # How generative models work
