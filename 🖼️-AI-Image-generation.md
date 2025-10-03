@@ -26,17 +26,16 @@
   - The number could variate depending the model this is how it works
     - Low -> fast, but less detail.
     - Medium -> sweet spot.
-    - High -> can improve realism, but diminishing returns (and slower).
+    - High -> can improve realism, but diminishing returns (and slower). Too high sometimes makes images look "overcooked."
   - The number can vary between (1 and N)
 
-Too high sometimes makes images look “overcooked.”
 
-- **Sampler** = The algorithm that controls how noise is removed step by step
+- **Sampler** = The algorithm that controls how noise is removed step by step.
   - Euler a -> fast, creative, less deterministic.
   - DPM++ 2M Karras -> smooth, detailed, highly recommended.
   - DDIM -> older, predictable, fast for testing.
 
-- **CFG** = Classifier-Free Guidance
+- **CFG** = Classifier-Free Guidance.
   - Used to control how strongly the model follows your text prompt versus just producing random plausible images.
   - The number could variate depending the model this is how it works
     - Low CFG -> The model has a lot of freedom.
